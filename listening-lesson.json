@@ -1,0 +1,20 @@
+{
+  "id": "lesson-6e5a9b12",
+  "title": "Science Museum Visit · 시범 듣기",
+  "script": "I'm going to visit the science museum on Saturday. The museum opens at ten in the morning. I'll go there by bus with my sister.",
+  "terms": [
+    {"en":"going to","ko":"~할 예정이다","kind":"표현"},
+    {"en":"science museum","ko":"과학 박물관","kind":"표현"},
+    {"en":"visit","ko":"방문하다","kind":"어휘"},
+    {"en":"Saturday","ko":"토요일","kind":"어휘"},
+    {"en":"opens at","ko":"~시에 문을 연다","kind":"표현"},
+    {"en":"morning","ko":"아침","kind":"어휘"},
+    {"en":"by bus","ko":"버스로","kind":"표현"},
+    {"en":"with my sister","ko":"여동생과 함께","kind":"표현"}
+  ],
+  "fields": [
+    {"label":"방문 요일","from":"Saturday","options":["Sunday","Friday","Monday"]},
+    {"label":"개장 시간","from":"ten","options":["nine","eleven","twelve"]},
+    {"label":"교통수단","from":"bus","options":["train","taxi","subway"]}
+  ]
+}
